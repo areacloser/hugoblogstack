@@ -4,6 +4,7 @@ favicon        = "/favicon.jpg"
 
 [footer]
     since = 2026
+    customText = '<span id="visit-info"></span>'
 
 [sidebar]
     emoji    = "🙌"

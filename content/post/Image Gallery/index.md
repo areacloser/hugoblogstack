@@ -1,5 +1,6 @@
 ---
 title: Image Gallery
+author: Jimmy Cai
 description: Showcasing the built-in image gallery support
 date: 2026-01-26
 slug: image-gallery

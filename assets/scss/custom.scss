@@ -13,6 +13,24 @@
   transform: scale(1.03, 1.03);
 }
 
+/*-----------首页欢迎横幅----------*/
+.welcome {
+  color: var(--card-text-color-main);
+  background: var(--card-background);
+  box-shadow: var(--shadow-l2);
+  border-radius: 10px;
+  display: block;
+  padding: 1.5rem 2rem;
+  margin-bottom: var(--section-separation);
+  transition: .6s ease;
+}
+
+/*
+.welcome:hover {
+  transform: scale(1.03, 1.03);
+}
+*/
+
 // 归档页面两栏
 @media (min-width: 1024px) {
   .article-list--compact {
@@ -114,4 +132,15 @@
 
 .tagCloud .tagCloud-tags a:hover {
   transform: scale(1.1, 1.1);
+}
+
+/*------------------Footer 一言----------*/
+.hitokoto {
+  color: var(--body-text-color);
+  font-weight: normal;
+  margin-bottom: var(--spacing-sm);
+}
+
+.hitokoto #hitokoto-from {
+  opacity: 0.6;
 }

@@ -1,0 +1,18 @@
+<section class="hitokoto">
+    <span id="hitokoto-text">加载中...</span>
+    <span id="hitokoto-from"></span>
+</section>
+
+<script>
+(function() {
+  fetch('https://v1.hitokoto.cn/?c=c&encode=json&charset=utf-8')
+    .then(function(res) { return res.json(); })
+    .then(function(data) {
+      document.getElementById('hitokoto-text').textContent = data.hitokoto;
+      document.getElementById('hitokoto-from').textContent = ' —— ' + data.from;
+    })
+    .catch(function() {
+      document.getElementById('hitokoto-text').textContent = '';
+    });
+})();
+</script>
