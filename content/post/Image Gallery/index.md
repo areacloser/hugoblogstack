@@ -12,6 +12,10 @@ tags:
 toc: false
 ---
 
+## Test the external links
+
+![Alpine](https://raw.gitcode.com/areacloser/images-for-hugo-blog/raw/main/alpine.png)
+
 Stack theme has a built-in support for image galleries. It allows you to create a beautiful gallery by simply placing multiple images side-by-side.
 
 ## Sample Gallery
@@ -39,4 +43,3 @@ To create a gallery, you just need to put multiple images in the same line (or p
 ---
 
 Gallery Syntax inspired by [Typlog](https://typlog.com/)
-
