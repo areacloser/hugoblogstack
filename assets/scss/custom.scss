@@ -1,0 +1,4 @@
+/* 取消分类标题的全大写转换（中文不需要 uppercase） */
+.section-title {
+    text-transform: none;
+}
