@@ -3,7 +3,10 @@
 
     <section class="article-views inline-meta">
         {{ partial "helper/icon" "eye" }}
-        <span class="article-analysic" data-path="{{ .RelPermalink }}" data-format="{{ T "article.views" }}">{{ T "article.viewsLoading" }}</span>
+        <span>
+            {{ T "article.pageview" }}
+            <span class="waline-pageview-count" data-path="{{ .RelPermalink }}">···</span>
+        </span>
     </section>
 
     {{- if ne .Lastmod .Date -}}

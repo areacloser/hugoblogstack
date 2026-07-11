@@ -8,34 +8,6 @@
     });
 </script>
 
-<!-- 文章浏览量 -->
-<script>
-    (async () => {
-        const els = document.querySelectorAll('.article-analysic')
-        if (!els.length) return
-
-        const endOfDay = new Date()
-        endOfDay.setHours(23, 59, 59, 999)
-        const endAt = endOfDay.getTime()
-        const headers = {
-            'authorization': 'Bearer 4T4bJhHvyb9jvQRtxOMycQSVhcQrEMaLP//X1qgRSL49bcwUuW722SCwvKvpZeQjKlDTF4W9x8wRWS1GkbNI1C/LlhCTFG07Oo13jFXFGo3BDeOI32TFhMcm6JQcegcZ4NUiosswzQxkbPdvuBk8aC2I5CpzZqD7Av4eYd6b/7kaTEzN3WT7rmZYWnoC90KDd4d70UhJt6gnzJ0wKBgG78S7hjzGE5vUcUWQ2xIz85ua9qSqvwabcxiXtN5o0//iVxal7zBJ6p7vcwiQcjtUHZfeidoHS2LghKNz9xX0BqcdWkzZH55M1pfXeG5sI+uQxPzc59K6j/S4c1ToEaK2CYnMxKQujMl0D6h79w=='
-        }
-        for (const el of els) {
-            const search = el.dataset.path || '/'
-            let pageviews = 0
-            try {
-                const res = await fetch(`https://gateway-us.umami.is/api/websites/f4b707eb-1661-402e-a1a0-0814b04d4389/metrics/expanded?startAt=1783666800000&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai&search=${search}&type=path`, { headers: headers })
-                const data = await res.json()
-                if (Array.isArray(data) && data.length > 0)
-                    pageviews = data[0].pageviews || 0
-            } finally {
-                const format = el.dataset.format || '%d 次阅读';
-                el.textContent = format.replace('%d', pageviews);
-            }
-        }
-    })()
-</script>
-
 <!-- 浏览量、访客、访问次数 -->
 <script>
     (async () => {
@@ -59,4 +31,26 @@
             spanElement.innerText = `浏览量:${pageviews} · 访客:${visitors} · 访问次数:${visits}`
         }
     })()
+</script>
+
+<script>
+  function updateTime() {
+      const targetDate = new Date("2026-07-11T00:00:00");
+      const now = new Date();
+      const diff = now - targetDate;
+
+      if (diff > 0) {
+          const seconds = Math.floor((diff / 1000) % 60);
+          const minutes = Math.floor((diff / (1000 * 60)) % 60);
+          const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+          const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+          const timeString = `${days}天 ${hours}小时 ${minutes}分 ${seconds}秒`;
+          document.getElementById("overTime").textContent = timeString;
+      }
+  }
+  // 初始化立即执行一次
+  updateTime();
+  // 每秒更新
+  setInterval(updateTime, 1000);
 </script>

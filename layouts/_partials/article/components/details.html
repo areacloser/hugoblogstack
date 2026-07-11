@@ -51,6 +51,11 @@
                     <span class="article-author">{{ $Page.Params.author }}</span>
                 {{ end }}
 
+                {{ partial "helper/icon" "pencil" }}
+                    <time class="article-time-reading">
+                        {{ T "article.wordCount" $Page.WordCount  }}
+                    </time>
+
                 {{ if $showReadingTime }}
                     {{ partial "helper/icon" "clock" }}
                     <time class="article-time--reading">

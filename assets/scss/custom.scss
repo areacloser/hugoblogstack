@@ -144,3 +144,17 @@
 .hitokoto #hitokoto-from {
   opacity: 0.6;
 }
+
+// 网站运行时长
+.runtime {
+  color: var(--body-text-color);
+  font-weight: normal;
+  font-size: 1.2rem;
+}
+
+// 统一图片圆角
+.section-image img,
+.article-list--compact .article-image img,
+.article-list--tile .article-image img {
+  border-radius: 8px;
+}

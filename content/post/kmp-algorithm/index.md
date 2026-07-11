@@ -1,5 +1,6 @@
 ---
 title: KMP算法讲解
+slug: kmp-algorithm
 description: 并不简明的KMP算法讲解
 date: 2026-07-11
 author: DeepSeek
@@ -7,7 +8,7 @@ categories:
   - "CS"
 tags:
   - algorithm
-image: https://raw.githubusercontent.com/areacloser/hugoblogstack-image/refs/heads/main/algorithm.png
+image: https://raw.gitcode.com/areacloser/hugoblogstack-image/raw/main/algorithm.png
 
 ---
 

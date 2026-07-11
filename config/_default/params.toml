@@ -33,7 +33,7 @@ favicon        = "/favicon.jpg"
     [comments.waline]
         serverURL    = "https://waline.areacloser.top/.netlify/functions/comment"
         lang         = "zh-cn"
-        pageview     = ""
+        pageview     = true
         emoji        = ["https://unpkg.com/@waline/emojis@1.0.1/weibo"]
         requiredMeta = ["name", "email", "url"]
 
