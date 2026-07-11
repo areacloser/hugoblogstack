@@ -1,15 +1,45 @@
 [[social]]
+    weight = 10
     identifier = "github"
     name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+    url        = "https://github.com/areacloser"
 
     [social.params]
         icon = "brand-github"
 
 [[social]]
-    identifier = "twitter"
-    name       = "Twitter"
-    url        = "https://twitter.com"
+    weight = 20
+    identifier = "bilibili"
+    name       = "BiliBili"
+    url        = "https://space.bilibili.com/1845556279"
 
     [social.params]
-        icon = "brand-twitter"
+        icon = "brand-bilibili"
+
+[[social]]
+    weight = 30
+    identifier = "x"
+    name       = "X (Formerly Twitter)"
+    url        = "https://x.com/areacloser"
+
+    [social.params]
+        icon = "brand-x"
+
+
+[[social]]
+    weight = 40
+    identifier = "telegram"
+    name       = "Telegram"
+    url        = "https://t.me/areacloser"
+
+    [social.params]
+        icon = "brand-telegram"
+
+[[social]]
+    weight = 50
+    identifier = "discord"
+    name       = "Discord"
+    url        = "https://discord.com"
+
+    [social.params]
+        icon = "brand-discord"
