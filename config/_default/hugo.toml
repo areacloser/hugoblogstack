@@ -18,5 +18,5 @@ hasCJKLanguage         = true
     pagerSize = 5
 
 [permalinks]
-    post = "/posts/:slug/"
+    post = "/post/:slug/"
     page = "/:slug/"

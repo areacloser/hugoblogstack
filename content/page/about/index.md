@@ -3,7 +3,7 @@ title: 关于
 slug: about
 description: 关于本站及其作者的一切。
 date: 2026-01-26
-lastmod: 2026-01-26
+lastmod: 2026-07-11
 menu:
     main: 
         weight: -90
@@ -22,6 +22,8 @@ menu:
 - [x] 添加社媒链接
 - [x] 本土化（取消i18n）
 - [ ] 配置PicGo GitCode图床
+- [ ] 配置PicGo Gitee图床
+- [x] 配置PicGo GitHub图床
 - [x] 添加字数统计
 - [x] 样式修改之友链
 - [x] 样式修改之主页
@@ -31,39 +33,29 @@ menu:
 - [x] 添加顶部加载进度条
 - [x] 添加一言
 - [x] 添加作者
+- [ ] 删除测试文章
 - [ ] 添加说说页
+- [ ] 配置友链分类
 - [ ] 配置CDN
 
 
-## 这是给谁看的？
+## 关于本站
 
-这是一个示例**关于**页面。你可以用它来介绍你自己、你的博客或你的项目。
+这可能是我的第六个个人博客了，从初二到准大一，一个又一个修（zhe）改（teng）博客的日夜伴我度过了五年青春。
 
+仔细想来，这几次的建站记录分别是这样的：
+
+   | 时间  | 事件 | 网站 |
+   | ----- | ---- | ----- |
+   | 初二下学期   | 初步接触GitHub Pages，对博客框架一无所知，纯HTML手写网页，页面很丑陋，但乐在其中 | areacloser.github.io 第一版  |
+   | 高一上学期   | 接触Jekyll框架（因为GitHub的宣传），开始使用Jekyll生成网页 | 无记录 |
+   | 高一上学期   | 采用Chirpy主题，接触lqip等技术 | areacloser.github.io 第二版 |
+   | 高三上学期   | 接触Stack 和 Hugo（因为这篇安装Arch Linux的博客[Arch Linux + Windows 双系统安装教程 - 清絮的博客](https://blog.linioi.com/posts/18/)），制作网站的第三版，部署至Surge.sh和Netlify，两个月后项目由于原位更改主题和操作失误而自毁 | areacloser.surge.sh |
+   | 高考结束后 | 拿到了自己的域名，打算重启个人博客，使用loveit主题，但因为不合适而放弃 | areacloser.github.io/hugoblogloveit |
+   | 现在 | 回归Stack主题，采用更规范的开发方式（docker+nginx本地部署搭配GitHub Actions远程部署；网站根目录覆盖主题；搭配AI进行开发）| blog.areacloser.top |
+
+希望这个网站能够长久运行下去！
+   
 ## 关于作者
 
-你好！我是一个热衷于博客和开源的爱好者。我喜欢探索新技术并向社区分享我的经验。
-
-### 我的旅程
-
-我在 10 多年前开始了我的 Web 开发之旅。自那以后，我参与了许多项目，从个人博客到大规模企业应用。
-
-### 技能
-
-- **前端**: HTML, CSS, JavaScript, React, Vue
-- **后端**: Node.js, Python, Go
-- **工具**: Git, Docker, Hugo, Neovim
-
-## 联系我
-
-如果你有任何问题或只是想打个招呼，请随时联系我！
-
-- **电子邮件**: [hello@example.com](mailto:hello@example.com)
-- **Twitter**: [@example](https://twitter.com/example)
-- **GitHub**: [example](https://github.com/example)
-
----
-
-> "Logic will get you from A to B. Imagination will take you everywhere."  
-> — *Albert Einstein*
-
----
+我是一个热衷于开源和自由软件（尤其是Linux）的爱好者。我喜欢探索新技术并向社区分享我的经验。
