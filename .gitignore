@@ -1,0 +1,17 @@
+# Hugo构建输出目录
+/public/
+
+# Hugo资源缓存目录
+/resources/_gen/
+
+# Hugo构建锁文件
+.hugo_build.lock
+
+# Hugo生成的统计文件
+hugo_stats.json
+
+# Hugo资源管道生成的JS配置
+/assets/jsconfig.json
+
+# build script
+build.sh

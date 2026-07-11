@@ -1,0 +1,7 @@
+[zh]
+    label  = "简体中文"
+    title  = "小窝"
+    #weight = 2
+
+    [zh.params.sidebar]
+        subtitle = "lanlan2_的个人网站"
