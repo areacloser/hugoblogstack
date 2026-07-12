@@ -13,6 +13,31 @@ menu:
 
 这应该是我个人网站的最后一版了
 
+## 致谢
+
+首先感谢Jimmy Cai的辛勤付出，这个主题实现了颜值与效率的完美结合，而且还有折腾的余地！
+
+- [Welcome | Stack](https://stack.cai.im/guide/)
+
+也要感谢热爱技术分享的每一位博主，没有他们详尽的教程，我的博客不可能成功搭建。以下是我参考的一部分博客
+
+Naive Koala
+- [Hugo Stack 魔改美化](https://www.xalaok.top/post/stack-modify/)
+- [Vercel 部署 Umami 网站统计服务](https://www.xalaok.top/post/umami-on-vercel/)
+- [Shields.io Badge 徽章使用方式记录](https://www.xalaok.top/post/shieldsio-badge/)
+
+剑夜の个人空间
+- [【建站技术】HUGO 博客中如何记录浏览量和网站运行时间](https://jianyesc.com/p/page_view_over_time/)
+- [【建站技术】为你的 Hugo 博客加入评论功能 (Waline)](https://jianyesc.com/p/depoly_comments/)
+
+Trrrrw's Blog
+- [通过Umami实现访客数、浏览量](https://www.trrw.tech/p/%E9%80%9A%E8%BF%87umami%E5%AE%9E%E7%8E%B0%E8%AE%BF%E5%AE%A2%E6%95%B0%E6%B5%8F%E8%A7%88%E9%87%8F/)
+- [Hugo Stack主题配置](https://www.trrw.tech/p/hugo-stack%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE/)
+
+木林彪的个人博客
+- [hugo stack 主题美化](https://blog.mulinbiao.com/post/stack-beautify/)
+
+
 ## TODO
 
 - [x] 创建仓库

@@ -19,16 +19,16 @@
         endOfDay.setHours(23, 59, 59, 999)
         const endAt = endOfDay.getTime()
         const headers = {
-            'authorization': 'Bearer 4T4bJhHvyb9jvQRtxOMycQSVhcQrEMaLP//X1qgRSL49bcwUuW722SCwvKvpZeQjKlDTF4W9x8wRWS1GkbNI1C/LlhCTFG07Oo13jFXFGo3BDeOI32TFhMcm6JQcegcZ4NUiosswzQxkbPdvuBk8aC2I5CpzZqD7Av4eYd6b/7kaTEzN3WT7rmZYWnoC90KDd4d70UhJt6gnzJ0wKBgG78S7hjzGE5vUcUWQ2xIz85ua9qSqvwabcxiXtN5o0//iVxal7zBJ6p7vcwiQcjtUHZfeidoHS2LghKNz9xX0BqcdWkzZH55M1pfXeG5sI+uQxPzc59K6j/S4c1ToEaK2CYnMxKQujMl0D6h79w=='
+            'authorization': 'Bearer dc6a7SqOaDc6todAZm20twes7tWaucEjtkeMo4j5EPWBURuVWToPYFFrDzluD2tDh9LusAd9jjcDlIjEh3IR318BTzXR06Ur71dGil8uHdtvdfhg/Hm1MufVcHpbUmVQBVxIRce6otqvnpvBJGvyFIym4E9j6IQ1HE8uVFWfVoLZOdLH6ZxOlz6b84AeYQx71PN64UAZgp0JkwxelwtiASdyUe8VwQ+UByQsn1SUOB8R+zFhTyO+1EGZwxUSiCAo7szPstGUlvQWCP0P+Hg9dWeL1qIJoV9FUjeimfudxofa0SdBineLJO28facdeJS+PKNH81I1DTog6WR1qFNsc8tzThcfwyVKoxc8o7AsUDO7QdA8ierc8upLoaVEVjUdyJ+fZZIWK1vaoQJn1K4df0TXUIGZzpWjfH5YFdbbeKZEEVJzspeebNCdUWvLdruSfJI0rDtTEuBPa0l3N6SLHvRk1kETCnAO3PipzkrIBc3o49nt/1YrWhHA6JdNWn2IzXMTXs5QmlL9E/cmG16VBGCWHWBJ3eJTl3u/2elqUJ75EDr1kCZV8uQWPqFQKOuKPFv93ndPK0DJVOZ5hPl0sLTApxKvVrp868dq2ISbKsLJ9IUn'
         }
         try {
-            const res = await fetch(`https://gateway-us.umami.is/api/websites/f4b707eb-1661-402e-a1a0-0814b04d4389/stats?startAt=1783666800000&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai`, { headers: headers })
+            const res = await fetch(`https://umami.areacloser.top/api/websites/7fc4e78e-f7e4-41df-a81e-fd5bb2d00657/stats?startAt=1783746000000&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai`, { headers: headers })
             const viewsData = await res.json()
             pageviews = viewsData.pageviews || 0
             visitors = viewsData.visitors || 0
             visits = viewsData.visits || 0
         } finally {
-            spanElement.innerText = `浏览量:${pageviews} · 访客:${visitors} · 访问次数:${visits}`
+            spanElement.innerText = `本站总浏览量: ${pageviews} · 访客: ${visitors} · 访问次数: ${visits}`
         }
     })()
 </script>
