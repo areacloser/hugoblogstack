@@ -3,7 +3,7 @@ date = '2025-10-04T12:25:08Z'
 author = "Found Not George"
 draft = false
 title = "一年来的新感想"
-description = "更去年的文章回扣一下，顺便加点新东西"
+description = "跟去年的文章回扣一下，顺便加点新东西"
 slug = "new-thoughts-throughout-the-year"
 tags = [
     "思考",

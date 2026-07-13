@@ -5,7 +5,7 @@ description: 并不简明的KMP算法讲解
 date: 2026-07-11
 author: DeepSeek
 categories: 
-  - "CS"
+  - CS
 tags:
   - algorithm
 image: https://raw.gitcode.com/areacloser/hugoblogstack-image/raw/main/algorithm.png
