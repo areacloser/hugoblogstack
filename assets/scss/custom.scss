@@ -13,24 +13,15 @@
   transform: scale(1.03, 1.03);
 }
 
-// 整卡可点击（标题链接 ::after 拉伸覆盖图片以外的区域）
-.article-list .article-details {
-  position: relative;
-}
+// 仅标题链接在悬停或键盘聚焦时变色
+.article-list .article-title a {
+  transition: color .2s ease;
 
-.article-list .article-title a::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-}
-
-// 分类标签提升层级，保持可独立点击
-.article-list .article-category a {
-  position: relative;
-  z-index: 1;
+  &:hover,
+  &:focus-visible {
+    color: var(--accent-color-darker);
+    opacity: 1;
+  }
 }
 
 /*-----------首页欢迎横幅----------*/
