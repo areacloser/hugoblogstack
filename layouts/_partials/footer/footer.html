@@ -11,6 +11,15 @@
     </section>
 
     <section class="powerby">
+        <span id="visit-info">
+            {{- if os.FileExists "static/umami-stats.json" -}}
+                {{- $stats := os.ReadFile "static/umami-stats.json" | transform.Unmarshal -}}
+                本站总浏览量: {{ int $stats.pageviews }} · 访客: {{ int $stats.visitors }} · 访问次数: {{ int $stats.visits }}
+            {{- else -}}
+                本站访问统计暂不可用
+            {{- end -}}
+        </span><br/>
+
         {{ with .Site.Params.footer.customText }}
             {{ . | safeHTML }} <br/>
         {{ end }}

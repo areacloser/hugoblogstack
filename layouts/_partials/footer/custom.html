@@ -8,31 +8,6 @@
     });
 </script>
 
-<!-- 浏览量、访客、访问次数 -->
-<script>
-    (async () => {
-        const spanElement = document.getElementById('visit-info')
-        let pageviews = 0
-        let visitors = 0
-        let visits = 0
-        const endOfDay = new Date()
-        endOfDay.setHours(23, 59, 59, 999)
-        const endAt = endOfDay.getTime()
-        const headers = {
-            'authorization': 'Bearer dc6a7SqOaDc6todAZm20twes7tWaucEjtkeMo4j5EPWBURuVWToPYFFrDzluD2tDh9LusAd9jjcDlIjEh3IR318BTzXR06Ur71dGil8uHdtvdfhg/Hm1MufVcHpbUmVQBVxIRce6otqvnpvBJGvyFIym4E9j6IQ1HE8uVFWfVoLZOdLH6ZxOlz6b84AeYQx71PN64UAZgp0JkwxelwtiASdyUe8VwQ+UByQsn1SUOB8R+zFhTyO+1EGZwxUSiCAo7szPstGUlvQWCP0P+Hg9dWeL1qIJoV9FUjeimfudxofa0SdBineLJO28facdeJS+PKNH81I1DTog6WR1qFNsc8tzThcfwyVKoxc8o7AsUDO7QdA8ierc8upLoaVEVjUdyJ+fZZIWK1vaoQJn1K4df0TXUIGZzpWjfH5YFdbbeKZEEVJzspeebNCdUWvLdruSfJI0rDtTEuBPa0l3N6SLHvRk1kETCnAO3PipzkrIBc3o49nt/1YrWhHA6JdNWn2IzXMTXs5QmlL9E/cmG16VBGCWHWBJ3eJTl3u/2elqUJ75EDr1kCZV8uQWPqFQKOuKPFv93ndPK0DJVOZ5hPl0sLTApxKvVrp868dq2ISbKsLJ9IUn'
-        }
-        try {
-            const res = await fetch(`https://umami.areacloser.top/api/websites/7fc4e78e-f7e4-41df-a81e-fd5bb2d00657/stats?startAt=1783746000000&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai`, { headers: headers })
-            const viewsData = await res.json()
-            pageviews = viewsData.pageviews || 0
-            visitors = viewsData.visitors || 0
-            visits = viewsData.visits || 0
-        } finally {
-            spanElement.innerText = `本站总浏览量: ${pageviews} · 访客: ${visitors} · 访问次数: ${visits}`
-        }
-    })()
-</script>
-
 <script>
   function updateTime() {
       const targetDate = new Date("2026-07-11T00:00:00");

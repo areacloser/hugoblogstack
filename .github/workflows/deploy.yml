@@ -5,6 +5,8 @@ on:
     branches:
       - main
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
 # 设置 GITHUB_TOKEN 的权限，以便部署到 GitHub Pages
 permissions:
@@ -20,6 +22,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -27,12 +30,19 @@ jobs:
         with:
           submodules: recursive
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch public Umami totals
+        env:
+          UMAMI_TOKEN: ${{ secrets.UMAMI_TOKEN }}
+        run: python3 scripts/umami_stats.py
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.172.4"
           extended: true
+          dart-sass-version: "2.2.0"
 
       - name: Setup Pages
         id: pages
@@ -46,6 +56,15 @@ jobs:
           hugo --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Check for exposed Umami credentials
+        run: |
+          if grep -rEiq 'Bearer[[:space:]]+[[:alnum:]_+./=-]{24,}|umami_[[:alnum:]_-]{24,}' public; then
+            echo "::error::Possible exposed credential in the Pages output."
+            exit 1
+          else
+            test "$?" -eq 1
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

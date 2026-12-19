@@ -10,6 +10,9 @@
 # Hugo生成的统计文件
 hugo_stats.json
 
+# GitHub Actions 生成的公开统计快照
+/static/umami-stats.json
+
 # Hugo资源管道生成的JS配置
 /assets/jsconfig.json
 

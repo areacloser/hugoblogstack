@@ -4,7 +4,6 @@ favicon        = "/favicon.jpg"
 
 [footer]
     since = 2026
-    customText = '<span id="visit-info">本站浏览统计加载中...</span>'
 
 [sidebar]
     emoji    = "🙌"
