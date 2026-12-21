@@ -1,0 +1,35 @@
+{{- $image := partial "helper/image" (dict "Resources" .Page.Resources "Image" .Destination "Context" .Page) -}}
+{{- $title := .Title | markdownify -}}
+{{- $url := urls.Parse .Destination -}}
+{{- $remote := in (slice "http" "https") $url.Scheme -}}
+{{- $svg := in (slice ".svg" ".svgz") (lower (path.Ext $url.Path)) -}}
+{{- $attributes := dict -}}
+{{- if and $image.Width $image.Height -}}
+    {{- $attributes = dict
+        "class" "gallery-image"
+        "data-flex-grow" (div (mul $image.Width 100) $image.Height)
+        "data-flex-basis" (printf "%dpx" (div (mul $image.Width 240) $image.Height))
+    -}}
+{{- else if and $remote (not $svg) -}}
+    {{/* 图床可能拒绝构建机的请求。先让 Stack 分组和生成图注，加载后由 custom.ts 补齐尺寸。 */}}
+    {{- $attributes = dict
+        "class" "gallery-image"
+        "data-flex-grow" 100
+        "data-flex-basis" "240px"
+    -}}
+{{- end -}}
+
+{{- partial "helper/responsive-image" (dict
+    "Resource" $image.Resource
+    "Widths" (cond .Page.Site.Params.ImageProcessing.Content.Enabled .Page.Site.Params.ImageProcessing.Content.Widths nil)
+    "Attributes" (merge $attributes (dict
+        "src" $image.Permalink
+        "width" $image.Width
+        "height" $image.Height
+        "alt" (.PlainText | safeHTML)
+        "title" $title
+        "data-title-escaped" ($title | htmlEscape)
+        "loading" "lazy"
+        "sizes" "(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px"
+    ))
+) -}}
